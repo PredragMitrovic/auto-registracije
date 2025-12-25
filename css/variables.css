@@ -1,0 +1,128 @@
+/**
+ * BALKAN TEHNIČKI PREGLED
+ * CSS Variables - CRNA + PLAVA + BELA (Čisto i Pro)
+ * ================================
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    /* ========================================
+     BOJE - Samo 3 primarne + crvena za CTA
+     ======================================== */
+
+    /* Primarne - CRNA, PLAVA, BELA */
+    --color-black: #000000;
+    --color-carbon: #0a0a0a;
+    --color-dark: #111111;
+    --color-white: #FFFFFF;
+
+    /* Plava - Primarni akcent */
+    --color-blue: #4796ff;
+    --color-blue-dark: #3a7fd9;
+    --color-blue-light: #6aadff;
+    --color-blue-glow: rgba(71, 150, 255, 0.4);
+
+    /* Alias za konzistentnost */
+    --color-accent: var(--color-blue);
+    --color-accent-dark: var(--color-blue-dark);
+    --color-accent-glow: var(--color-blue-glow);
+
+    /* Gray Scale */
+    --color-gray-900: #0a0a0a;
+    --color-gray-800: #1a1a1a;
+    --color-gray-700: #2a2a2a;
+    --color-gray-600: #3a3a3a;
+    --color-gray-500: #6b7280;
+    --color-gray-400: #9ca3af;
+    --color-gray-300: #d1d5db;
+    --color-gray-200: #e5e7eb;
+    --color-gray-100: #f3f4f6;
+    --color-gray-50: #f9fafb;
+
+    /* Crvena - Samo za CTA dugmad */
+    --color-secondary: #e63946;
+    --color-secondary-hover: #d62839;
+
+    /* Semantičke */
+    --color-success: #10b981;
+    --color-warning: #f59e0b;
+    --color-error: #ef4444;
+    --color-info: var(--color-blue);
+
+    /* ========================================
+     FONTOVI
+     ======================================== */
+    --font-display: 'Bebas Neue', Impact, sans-serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+    /* Veličine */
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1.125rem;
+    --text-xl: 1.25rem;
+    --text-2xl: 1.5rem;
+    --text-3xl: 2rem;
+    --text-4xl: 2.5rem;
+    --text-5xl: 3.5rem;
+    --text-6xl: 4.5rem;
+    --text-7xl: 6rem;
+
+    /* Težine */
+    --font-regular: 400;
+    --font-medium: 500;
+    --font-semibold: 600;
+    --font-bold: 700;
+    --font-extrabold: 800;
+
+    /* ========================================
+     SPACING
+     ======================================== */
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.25rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-10: 2.5rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+    --space-20: 5rem;
+    --space-24: 6rem;
+
+    /* ========================================
+     BORDER RADIUS
+     ======================================== */
+    --radius-none: 0;
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 20px;
+    --radius-full: 9999px;
+
+    /* ========================================
+     SHADOWS
+     ======================================== */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+    --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.12);
+    --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.15);
+    --shadow-xl: 0 20px 60px rgba(0, 0, 0, 0.2);
+    --shadow-glow: 0 0 40px var(--color-blue-glow);
+
+    /* ========================================
+     TRANSITIONS
+     ======================================== */
+    --transition-fast: 150ms ease;
+    --transition-base: 300ms ease;
+    --transition-slow: 500ms ease;
+    --transition-bounce: 500ms cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    /* ========================================
+     LAYOUT
+     ======================================== */
+    --container-max: 1400px;
+    --header-height: 90px;
+}
